@@ -9,11 +9,11 @@ This repository contains code and processed input datasets required to reproduce
 ## Repositories associated with this study
 
 ### Machine learning to predict the effects of BAFinh on chromatin accessibility:
-- https://github.com/aodgulka/accessibility-prediction-from-chipseq (initial submission commit aac8beb59a894f3fdc9afd22eafeeee19bdb711f)
-
+- https://github.com/aodgulka/accessibility-prediction-from-chipseq
+  
 ### Additional code and figure generation:
-- https://github.com/aodgulka/BAFinh_Stimulus (initial submission commit 8e9a44cd087d59cbbacff2fdd6afc8179069cc67)
-
+- https://github.com/aodgulka/BAFinh_Stimulus
+  
 ---
 
 Raw sequencing data (FASTQs) can be accessed via GEO: GSE318082 (ATAC-seq), GSE318083 (RNA-seq).

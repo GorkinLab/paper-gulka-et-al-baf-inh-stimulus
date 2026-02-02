@@ -8,7 +8,7 @@ This repository contains code and processed input datasets required to reproduce
 
 ## Repositories associated with this study
 
-### Machine learning pipelines to predict the effects of BAFinh on chromatin accessibility:
+### Machine learning to predict the effects of BAFinh on chromatin accessibility:
 - https://github.com/aodgulka/accessibility-prediction-from-chipseq
 
 ### Additional code and figure generation:

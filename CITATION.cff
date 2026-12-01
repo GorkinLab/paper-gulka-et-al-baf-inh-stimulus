@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and this archive."
+title: "Code for the manuscript: BAF activity maintains primed enhancer accessibility and is continuously required for transcriptional responses to multiple stimuli"
+authors:
+  - family-names: Gulka
+    given-names: "Alexander O. D."
+    orcid: "https://orcid.org/0000-0003-2926-1047"
+  - family-names: Kang
+    given-names: "Kihoon Alan"
+  - family-names: Gorkin
+    given-names: "David U."
+    orcid: "https://orcid.org/0000-0003-4944-4107"
+license: MIT

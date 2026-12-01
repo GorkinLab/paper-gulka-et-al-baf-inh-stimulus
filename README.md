@@ -2,7 +2,7 @@
 
 This repository contains code and processed input datasets required to reproduce the analyses presented in the manuscript:
 
-> **BAF complexes maintain accessibility at stimulus-responsive chromatin and are continuously required for transcriptional stimulus responses**  
+> **BAF activity maintains primed enhancer accessibility and is continuously required for transcriptional responses to multiple stimuli**  
 > A. O. D. Gulka, K. A. Kang, Z. Zhou, & D. U. Gorkin
 
 Analyses are implemented as **Jupyter notebooks** executed using an **R kernel**.

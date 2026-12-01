@@ -21,10 +21,3 @@ This repository contains an archived record of the code used in the paper:
   https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_47/gencode.v47.annotation.gtf.gz
   and place it in `BAFinh_Stimulus/inputs/GENCODE/`.
 ---
-
-## How to cite
-
-If you use this code, please cite our manuscript and the archived release:
-
-> <To be added>
----

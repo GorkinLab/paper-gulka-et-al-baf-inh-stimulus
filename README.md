@@ -1,22 +1,30 @@
 # Manuscript Code
 
-This repository contains code and processed input datasets required to reproduce the analyses presented in the manuscript:
+This repository contains an archived record of the code used in the paper:
 
-> **BAF complexes maintain accessibility at stimulus-responsive chromatin and are required for transcriptional stimulus responses**  
+> **BAF activity maintains primed enhancer accessibility and is continuously required for transcriptional responses to multiple stimuli.**  
 > A. O. D. Gulka, K. A. Kang, Z. Zhou, & D. U. Gorkin
 ---
 
-## Repositories associated with this study
+## Contents
 
-### Machine learning to predict the effects of BAFinh on chromatin accessibility:
-- https://github.com/aodgulka/accessibility-prediction-from-chipseq
-  
-### Additional code and figure generation:
-- https://github.com/aodgulka/BAFinh_Stimulus
-  
+| Folder | Contents | Source |
+|---|---|---|
+| `BAFinh_Stimulus/` | Jupyter notebooks (R kernel) and processed inputs that generate paper figures | [aodgulka/BAFinh_Stimulus](https://github.com/aodgulka/BAFinh_Stimulus), tag `v1.0` |
+| `accessibility-prediction-from-chipseq/` | Python pipeline for training random forest and ridge regression models to predict BAF-inhibitor-induced accessibility changes from ENCODE ChIP-seq features | [aodgulka/accessibility-prediction-from-chipseq](https://github.com/aodgulka/accessibility-prediction-from-chipseq), tag `v1.0` |  
 ---
 
-Raw sequencing data (FASTQs) can be accessed via GEO: GSE318082 (ATAC-seq), GSE318083 (RNA-seq).
-Processed signal tracks can be viewed using the UCSC Genome Browser: https://genome.ucsc.edu/s/agulka/hg38_GM12878_BAFinh_Stimulus
+## Notes
 
+- Gene annotation: GENCODE v47 (`gencode.v47.annotation.gtf.gz`), not included.
+  Download from
+  https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_47/gencode.v47.annotation.gtf.gz
+  and place it in `BAFinh_Stimulus/inputs/GENCODE/`.
+---
+
+## How to cite
+
+If you use this code, please cite our manuscript and the archived release:
+
+> <To be added>
 ---
